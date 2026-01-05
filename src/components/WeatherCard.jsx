@@ -101,12 +101,12 @@ const WeatherCard = () => {
 
   return (
     <div
-      className="container mx-auto my-8 lg:p-12 p-2 rounded-lg lg:h-[45vh] h-auto bg-cover  relative flex items-center justify-center"
+      className="container mx-auto my-8 lg:p-12 p-2 rounded-lg lg:min-h-[45vh] lg:h-auto h-auto bg-cover  relative flex items-center justify-center"
       style={{
         backgroundImage: `url(${weatherpic})`,
       }}
     >
-      <div className="w-full bg-black/30 text-white  backdrop-blur-sm rounded-xl p-6 flex justify-between items-center gap-12 flex-wrap mx-4">
+      <div className="w-full h-auto bg-black/30 text-white  backdrop-blur-sm rounded-xl p-6 flex justify-between items-center gap-12 flex-wrap mx-4">
         <div className="flex flex-col items-start justify-center lg:gap-5">
           <div className="lg:text-4xl text-lg font-bold ">{dateString}</div>
           <div className="lg:text-6xl text-2xl font-bold ">{realtime}</div>

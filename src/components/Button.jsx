@@ -3,10 +3,10 @@ const Button = ({ children, normal = true,round=false, ...rest }) => {
     <>
         <button
           style={{
-            color: normal ? "black" : "red",
+            color: normal ? "black" : "white",
             border: "1px solid",
             borderColor: normal ? "#ccc" : "red",
-            background: normal ? "rgba(190, 242, 100)" : "#ffeaea",
+            background: normal ? "rgba(190, 242, 100)" : "red",
             borderRadius: round ? '50%' : 4,
             padding: "8px 8px",
             cursor: "pointer",
