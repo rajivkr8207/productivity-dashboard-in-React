@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root{
+  --primary-bg: white;
+  --text:black;
+}
+body{
+  background-color: var(--primary-bg);
+  color: var(--text);
+}
