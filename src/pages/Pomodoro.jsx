@@ -30,7 +30,7 @@ const Pomodoro = () => {
         }
         return prev - 1;
       });
-    }, 10);
+    }, 1000);
   };
   const pauseTimer = () => {
     clearInterval(intervalRef.current);
@@ -40,8 +40,11 @@ const Pomodoro = () => {
 
   const resetTimer = () => {
     pauseTimer();
-    setIsBreak(false);
-    setTime(WORK_TIME);
+    if(isBreak){
+      setTime(BREAK_TIME);
+    }else{
+      setTime(WORK_TIME)
+    }
   };
   const breakTimer = () => {
     pauseTimer();
@@ -95,7 +98,7 @@ const Pomodoro = () => {
           {isBreak ? 
            <button
            onClick={pomodoroTimer}
-           className="flex-1 bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition"
+           className="flex-1 bg-blue-500 text-sm hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-full transition"
          >
           Pomodoro
          </button>:

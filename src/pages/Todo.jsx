@@ -63,9 +63,9 @@ const handleEdit = (id)=>{
     value={title}
     onChange={(e)=>setTiltle(e.target.value)}
     placeholder="Add a new task"
-    className="flex-grow border border-black font-semibold rounded-full px-4 py-2 focus:outline-none "
+    className="flex-grow border border-[var(--text)] text-white font-semibold rounded-full px-4 py-2 focus:outline-none "
     />
-   <button type='submit' className="ml-2 bg-white/50 rounded-full p-2 rounded focus:outline-none transition">
+   <button type='submit' className="ml-2 text-black bg-white/50 border border-[var(--text)] rounded-full p-2 rounded focus:outline-none transition">
     <Plus />
    </button>
 
@@ -76,7 +76,7 @@ const handleEdit = (id)=>{
 <div key={idx} className="space-y-4">
   <div className="lg:w-md w-full flex items-center bg-white/30 rounded-full px-6 py-3 shadow">
     <input type="checkbox" className="mr-3 h-5 w-5  cursor-pointer" checked={item.completed ? true : false} onChange={()=>{handleCompleted(item.id)}} />
-    <span className="flex-grow text-black font-semibold">{item.title}</span>
+    <span className="flex-grow text-[var(--text)] font-semibold">{item.title.slice(0,16)}</span>
     <button onClick={()=>handleEdit(item.id)} className="ml-2 text-blue-500 hover:text-blue-700 px-2 py-1 rounded focus:outline-none transition">
     <SquarePen />
     </button>
